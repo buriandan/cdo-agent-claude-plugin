@@ -33,16 +33,13 @@ The plugin adds hooks which run one short script, `hooks/remind.sh`, with `sh` o
 
 The reminders never stop a step, never ask for an approval and never change what Claude runs. When the script fails, your work goes on. When CDO Agent is not available, Claude is told to go on and to mention it at the end. Claude decides whether to ask, so a reminder is not a guarantee that it does. Changes of text only, such as documentation, need no question.
 
-The script reads only the text of a shell command. It does not notice code written by another program, for example by a Python script, and it runs no command of yours.
+Of a shell command, the script reads only the first line up to the first quote (for `sed` and `perl` also the quoted expression) and runs nothing of it. It does not notice code written further on, or by another program, for example by a Python script.
 
 ## What stays on your computer
 
-The script keeps two things in the data folder of the plugin, `~/.claude/plugins/data/`:
+The script keeps one file, `log.tsv`, in the data folder of the plugin under `~/.claude/plugins/data/`. A line holds the time, the id of the session and one word, `asked` or `changed-without-advice`.
 
-- `log.tsv`: the time, the id of the session and one word, `asked` or `changed-without-advice`
-- `sessions/`: empty marker files named by the id of the session, removed after 30 days
-
-It never records a path, a command, code or what you wrote. You can delete the folder at any time. The script itself sends nothing anywhere.
+It never records a path, a command, code or what you wrote. You can delete the file at any time. The script itself sends nothing anywhere.
 
 ## What is sent to CDO Agent
 
@@ -60,7 +57,7 @@ Disable or uninstall the plugin in `/plugin`. To keep the connection without the
 
 ## Help
 
-Something does not work: run `/mcp` and sign in to `cdo-agent` again, then start a new session. The reminders need `sh`; on Windows it comes with Git for Windows.
+Something does not work: run `/mcp` and sign in to `cdo-agent` again, then start a new session. The reminders need `sh`; on Windows it comes with Git for Windows. Without it there are no reminders, and your work and the connection go on.
 
 - Privacy: https://app.cdoagent.ai/privacy
 - Terms: https://app.cdoagent.ai/terms
