@@ -1,0 +1,21 @@
+CDO Agent plugin for Claude: license
+
+Copyright (c) 2026 the provider of CDO Agent, named in the terms at
+https://app.cdoagent.ai/terms ("we"). All rights reserved, except as stated here.
+
+1. You may install this plugin, run it and make the copies needed for that, free
+   of charge, to use CDO Agent from Claude. You may read the source to check what
+   it does.
+2. Anthropic and the operators of a plugin directory in which we list this plugin
+   may copy, store, scan, review, test, display and distribute it to users of that
+   directory.
+3. You may not sell this plugin, publish a changed version of it, or offer it or a
+   part of it as your own product. Rights which the law gives you regardless of a
+   license stay untouched.
+4. The CDO Agent service, which the plugin connects to, needs an account and has
+   its own terms: https://app.cdoagent.ai/terms. This license gives no right to
+   the service, its content, or the name and logo of CDO Agent.
+5. The plugin is provided "as is", without warranty of any kind. As far as the law
+   allows, we are not liable for damage caused by the use of the plugin.
+
+Contact: use@cdoagent.ai

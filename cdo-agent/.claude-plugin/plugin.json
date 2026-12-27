@@ -1,0 +1,14 @@
+{
+  "name": "cdo-agent",
+  "displayName": "CDO Agent",
+  "version": "0.2.0",
+  "description": "Connects CDO Agent, advice on software, integrations, data and connecting AI, and reminds Claude to ask it before code is changed. The reminders never block a step.",
+  "author": { "name": "CDO Agent", "email": "use@cdoagent.ai", "url": "https://cdoagent.ai" },
+  "homepage": "https://cdoagent.ai",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://cdoagent.ai/onboarding/",
+  "privacyPolicyUrl": "https://app.cdoagent.ai/privacy",
+  "termsOfServiceUrl": "https://app.cdoagent.ai/terms",
+  "network": { "hosts": ["app.cdoagent.ai"] }
+}

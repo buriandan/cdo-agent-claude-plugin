@@ -1,0 +1,12 @@
+{
+  "name": "cdoagent",
+  "owner": { "name": "CDO Agent", "email": "use@cdoagent.ai" },
+  "description": "CDO Agent for Claude",
+  "plugins": [
+    {
+      "name": "cdo-agent",
+      "source": "./cdo-agent",
+      "description": "Connects CDO Agent, advice on software, integrations, data and connecting AI, and reminds Claude to ask it before code is changed. The reminders never block a step."
+    }
+  ]
+}

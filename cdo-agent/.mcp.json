@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "cdo-agent": { "type": "http", "url": "https://app.cdoagent.ai/mcp" }
+  }
+}
